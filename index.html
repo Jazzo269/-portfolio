@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jaismeen Kaur Gill | Freelance Web Developer</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:#0b1220;
+    color:white;
+    line-height:1.6;
+}
+
+/* NAVIGATION */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(11,18,32,0.85);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    font-size:20px;
+    font-weight:700;
+}
+
+nav a{
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+    max-width:800px;
+}
+
+.hero p{
+    color:#cbd5e1;
+    max-width:700px;
+    font-size:18px;
+}
+
+.btn{
+    margin-top:30px;
+    padding:14px 32px;
+    background:white;
+    color:#0b1220;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* SECTIONS */
+section{
+    padding:100px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+/* ABOUT */
+.about p{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    color:#cbd5e1;
+    font-size:17px;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:#111a2e;
+    padding:14px 22px;
+    border-radius:10px;
+    border:1px solid #1f2a44;
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#111a2e;
+    padding:30px;
+    border-radius:14px;
+    border:1px solid #1f2a44;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    border-color:#3b82f6;
+}
+
+.project-card h3{
+    margin-bottom:15px;
+}
+
+.project-card p{
+    color:#cbd5e1;
+    font-size:15px;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service-box{
+    background:#111a2e;
+    padding:25px;
+    border-radius:14px;
+    border:1px solid #1f2a44;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    background:#111a2e;
+    display:inline-block;
+    padding:30px 50px;
+    border-radius:14px;
+    border:1px solid #1f2a44;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    color:#64748b;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Jaismeen Gill</h2>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>I Build Modern Websites For Businesses</h1>
+
+    <p>
+        Freelance web developer based in the UK creating modern,
+        responsive and professional websites using HTML, CSS,
+        JavaScript and AI tools.
+    </p>
+
+    <a href="#contact" class="btn">Hire Me</a>
+</div>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+        I’m Jaismeen Kaur Gill, a beginner freelance web developer focused on creating
+        clean and modern websites for businesses and personal brands.
+        I use AI-assisted coding tools alongside frontend development skills
+        to build responsive, professional websites.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Landing Pages</div>
+        <div class="skill">AI Assisted Coding</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Restaurant Website</h3>
+            <p>
+                Modern restaurant landing page with menu sections,
+                booking area and responsive mobile design.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Fitness Coach Website</h3>
+            <p>
+                Professional landing page designed to help fitness
+                coaches gain leads and clients online.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Business Landing Page</h3>
+            <p>
+                Clean business website focused on branding,
+                conversions and customer engagement.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="services">
+
+        <div class="service-box">
+            <h3>Business Websites</h3>
+            <p>Professional websites for local businesses and brands.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Landing Pages</h3>
+            <p>Modern landing pages designed to generate leads and sales.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Responsive Design</h3>
+            <p>Mobile-friendly websites that work across all devices.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-box">
+        <p><strong>Email:</strong> your@email.com</p>
+        <p>Available for freelance projects in the UK.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Jaismeen Kaur Gill — Freelance Web Developer
+</footer>
+
+</body>
+</html>
